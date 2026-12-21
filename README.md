@@ -1,5 +1,14 @@
 # TBBO_DATA_PROJECT_FULL_V_1_3_BLUEPRINT
+
 GETTING TBBO DATA FOR 20+ MARKETS 
+
+Budget : 
+
+either less than *200$*
+(there's 100$ of deposit for AMP which is not even money spent in theory )
+or less than *600$*
+(there's 500$ of deposit for  Ironbeam which is not even money spent in theory ) 
+for theoretically getting *30 000+ $ of data*. 
 
 
 OUTPUT 1 (Response): 
